@@ -1,0 +1,1 @@
+sh /sdcard/ASSASSING🥷.sh
